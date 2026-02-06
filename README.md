@@ -1,1 +1,3 @@
-# Trip-Rift-Project-for-sale-crypto-accepted-
+Project for sale (crypto accepted) 
+
+https://trip-rift.com/
